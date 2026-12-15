@@ -1,5 +1,5 @@
-from datetime import datetime
 import webbrowser
+from datetime import datetime
 
 print("JARVIS online. Type 'quit' to shut me down.")
 
